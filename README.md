@@ -1,8 +1,9 @@
 # Smart Campus Parking - Exercise 7 Submission
 
 ## Team Details
-* **Student 1:** [Full Name] | [ID]
-* **Student 2:** [Full Name] | [ID]
+* **Student 1:** Yaakov Fumm | Yaakov.Fumm@e.braude.ac.il
+* **Student 2:** Gal Florenthal | Gal.Florenthal@e.braude.ac.il
+* **Student 3:** Segev Morag | Segev.Morag@e.braude.ac.il
 * **GitHub Repository:** [https://github.com/JacoobJacoob/ex7](https://github.com/JacoobJacoob/ex7)
 * **Course:** 61756 - Software Engineering Methods, Braude College of Engineering, Karmiel
 
